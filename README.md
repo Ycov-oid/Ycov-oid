@@ -1,5 +1,5 @@
 # About Me:
-Hi there! I'm Jacob, currently figuring out wether I continue this field or not, but this is it. 
+Hi there! I'm Jacob, currently figuring out whether I continue this field or not, but this is it. 
 
 
 ##  Socials:
